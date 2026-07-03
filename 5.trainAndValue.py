@@ -1,0 +1,1 @@
+X_train, X_val, y_train, y_val = train_test_split(X, y_categorical, test_size=0.2, stratify=y, random_state=42)

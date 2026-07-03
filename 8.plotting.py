@@ -1,0 +1,5 @@
+plt.plot(history.history['accuracy'], label='Train Acc')
+plt.plot(history.history['val_accuracy'], label='Val Acc')
+plt.title("Training Accuracy")
+plt.legend()
+plt.show()
